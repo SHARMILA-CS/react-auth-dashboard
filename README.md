@@ -68,3 +68,71 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+# React Auth Dashboard (TASK2)
+
+This is a **React project demonstrating authentication, protected routes, and a dashboard layout** with profile and settings pages.
+
+---
+
+## Features
+
+- Login page with email/password validation
+- Protected dashboard routes
+- Dashboard layout with:
+  - Profile page
+  - Settings page
+- Navbar with login/logout functionality
+- React Context API for managing authentication state
+- Routing with React Router v6
+
+---
+
+## Folder Structure
+src/
+├─ components/
+│ ├─ AppNavbar.js # Navbar with login/logout and navigation
+│ └─ ProtectedRoute.js # Wrapper for protected routes
+├─ context/
+│ └─ AuthContext.js # Context API for authentication state
+├─ pages/
+│ ├─ DashboardLayout.js # Layout for dashboard routes
+│ ├─ Login.js # Login page
+│ ├─ Profile.js # Profile page under dashboard
+│ └─ Settings.js # Settings page under dashboard
+├─ App.js # Main app component with routes
+├─ index.js # App entry point
+
+
+---
+
+## Technologies Used
+
+- React
+- React Router v6
+- Context API
+- Bootstrap (optional)
+- JavaScript (ES6+)
+
+---
+
+## Getting Started
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/SHARMILA-CS/react-auth-dashboard.git
+2. Navigate to the project directory:
+
+cd react-auth-dashboard
+
+
+3. Install dependencies:
+
+npm install
+
+
+4. Run the development server:
+
+npm start
